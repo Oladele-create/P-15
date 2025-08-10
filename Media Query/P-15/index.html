@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>RichSim | Jewelry & Cosmetics</title>
+    <link rel="stylesheet" href="app.css" />
+    <link rel="stylesheet" href="script.js">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">RichSim</h1>
+            <nav>
+                <ul id="nav-links" class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Jewelry</a></li>
+                    <li><a href="#">Cosmetics</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Welcome to RichSim</h2>
+            <p>Luxury Jewelry & Elegant Cosmetics — For the Bold and Beautiful.</p>
+        </section>
+
+        <section class="products">
+            <div class="product-category">
+                <h3>✨ Jewelry Collection</h3>
+                <div class="product-items">
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150" alt="Diamond Ring">
+                        <h4>Diamond Ring</h4>
+                        <p>Elegant and timeless. Perfect for any occasion.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150" alt="Gold Necklace">
+                        <h4>Gold Necklace</h4>
+                        <p>Bold gold pieces that shine with luxury.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-category">
+                <h3>💄 Cosmetics Collection</h3>
+                <div class="product-items">
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150" alt="Lipstick">
+                        <h4>RichSim Lipstick</h4>
+                        <p>Velvety texture with long-lasting color.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150" alt="Eyeshadow Palette">
+                        <h4>Eyeshadow Palette</h4>
+                        <p>Bold colors for every look, from day to night.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 RichSim. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js">
+        // Mobile nav toggle
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+});
+
+    </script>
+</body>
+</html>

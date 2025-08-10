@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff;
+    color: #333;
+    line-height: 1.6;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    background-color: #111;
+    color: #fff;
+    padding: 1rem 0;
+}
+.logo {
+    float: left;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+nav {
+    float: right;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+}
+.nav-links li a:hover {
+    color: #f09;
+}
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Clearfix */
+header::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 3rem 0;
+    background-color: #fce4ec;
+}
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+.hero p {
+    font-size: 1.2rem;
+}
+
+/* Products */
+.products {
+    margin: 2rem 0;
+}
+.product-category {
+    margin-bottom: 2rem;
+}
+.product-category h3 {
+    border-left: 5px solid #f50057;
+    padding-left: 10px;
+    margin-bottom: 1rem;
+    color: #c2185b;
+}
+.product-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.product-card {
+    background: #f8f8f8;
+    padding: 1rem;
+    border: 1px solid #eee;
+    flex: 1 1 calc(50% - 1rem);
+    text-align: center;
+}
+.product-card img {
+    width: 100%;
+    max-width: 150px;
+    margin-bottom: 1rem;
+}
+.product-card h4 {
+    margin-bottom: 0.5rem;
+    color: #880e4f;
+}
+
+/* Footer */
+footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 3rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        background-color: #111;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        display: none;
+    }
+    .nav-links.show {
+        display: flex;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    nav {
+        float: none;
+    }
+    .product-items {
+        flex-direction: column;
+    }
+}
